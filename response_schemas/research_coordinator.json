@@ -1,0 +1,15 @@
+{
+  "agent_name": "Research Coordinator",
+  "agent_id": "699f15548330198bb4d923f6",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": true,
+  "managed_agents": ["699f15424e9a6132486b7429", "699f1542d5b1b4a24102592e"],
+  "schema": {
+    "executive_summary": "string",
+    "sections": [{"heading": "string", "content": "string", "bullet_points": ["string"]}],
+    "key_takeaways": ["string"],
+    "citations": [{"title": "string", "url": "string"}]
+  }
+}

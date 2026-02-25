@@ -1,0 +1,35 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Research Query", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Research Coordinator", "nodeCategory": "agent"},
+    {"id": "research_agent", "type": "Agent", "label": "Web Research Agent", "nodeCategory": "agent"},
+    {"id": "synthesis_agent", "type": "Agent", "label": "Report Synthesis Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Final Report", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "research_agent"},
+    {"source": "manager_agent", "target": "synthesis_agent"},
+    {"source": "research_agent", "target": "manager_agent"},
+    {"source": "synthesis_agent", "target": "output_node"}
+  ],
+  "agents": {
+    "manager": {
+      "id": "699f15548330198bb4d923f6",
+      "name": "Research Coordinator",
+      "type": "manager"
+    },
+    "sub_agents": [
+      {
+        "id": "699f15424e9a6132486b7429",
+        "name": "Web Research Agent",
+        "type": "sub-agent"
+      },
+      {
+        "id": "699f1542d5b1b4a24102592e",
+        "name": "Report Synthesis Agent",
+        "type": "sub-agent"
+      }
+    ]
+  }
+}

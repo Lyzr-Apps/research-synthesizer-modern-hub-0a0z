@@ -1,0 +1,14 @@
+{
+  "agent_name": "Report Synthesis Agent",
+  "agent_id": "699f1542d5b1b4a24102592e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": false,
+  "schema": {
+    "executive_summary": "string",
+    "sections": [{"heading": "string", "content": "string", "bullet_points": ["string"]}],
+    "key_takeaways": ["string"],
+    "citations": [{"title": "string", "url": "string"}]
+  }
+}

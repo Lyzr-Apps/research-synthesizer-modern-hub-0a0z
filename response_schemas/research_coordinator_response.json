@@ -1,0 +1,50 @@
+{
+  "agent_name": "Research Coordinator",
+  "agent_id": "699f15548330198bb4d923f6",
+  "description": "Orchestrates the research workflow \u2014 routes the user's topic to the research agent, passes raw findings to the synthesis agent, and returns the final structured report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "sections": [
+      {
+        "heading": "string",
+        "content": "string",
+        "bullet_points": [
+          "string"
+        ]
+      }
+    ],
+    "key_takeaways": [
+      "string"
+    ],
+    "citations": [
+      {
+        "title": "string",
+        "url": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "sections": [
+      {
+        "heading": "sample string",
+        "content": "sample string",
+        "bullet_points": [
+          "sample string"
+        ]
+      }
+    ],
+    "key_takeaways": [
+      "sample string"
+    ],
+    "citations": [
+      {
+        "title": "sample string",
+        "url": "sample string"
+      }
+    ]
+  }
+}

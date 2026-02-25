@@ -1,0 +1,19 @@
+{
+  "agents": {
+    "research_coordinator": {
+      "agent_id": "699f15548330198bb4d923f6",
+      "name": "Research Coordinator",
+      "type": "manager"
+    },
+    "web_research_agent": {
+      "agent_id": "699f15424e9a6132486b7429",
+      "name": "Web Research Agent",
+      "type": "sub-agent"
+    },
+    "report_synthesis_agent": {
+      "agent_id": "699f1542d5b1b4a24102592e",
+      "name": "Report Synthesis Agent",
+      "type": "sub-agent"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "agent_name": "Web Research Agent",
+  "agent_id": "699f15424e9a6132486b7429",
+  "agent_type": "text",
+  "accessor": "text",
+  "has_module_outputs": false,
+  "is_manager": false,
+  "schema": {
+    "research_findings": "string",
+    "sources": "string",
+    "key_statistics": "string",
+    "expert_opinions": "string"
+  }
+}
